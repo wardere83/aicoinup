@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AICoinUp - AI Crypto Trader</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="icon" href="assets/img/favicon.ico" />
+</head>
+<body>
+  <header>
+    <div class="logo">🤖 AICoinUp</div>
+    <nav>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#signals">Signals</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#setup">Setup</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <h1>AI-Powered Crypto Trading</h1>
+      <p>Scan, screen, and trade meme coins automatically using GMGN OpenAPI Skills.</p>
+      <a href="#dashboard" class="btn-primary">Launch Trader</a>
+      <a href="https://gmgn.ai/ai?chain=sol&tab=skills_market" target="_blank" class="btn-secondary">GMGN Skills Market</a>
+    </section>
+
+    <!-- Dashboard -->
+    <section id="dashboard" class="section">
+      <h2>📊 AI Trader Dashboard</h2>
+      <div class="pipeline">
+        <div class="step active">
+          <span class="icon">🔍</span>
+          <h3>1. AI Screening</h3>
+          <p>Scans 5-min trending tokens &amp; newly created tokens on Pump.fun, filters by smart money count, bundle %, and KOL activity.</p>
+        </div>
+        <div class="step">
+          <span class="icon">🧠</span>
+          <h3>2. AI Decision</h3>
+          <p>Runs Token Security Check, Dev Info Analysis, and Smart Money Buy Signal scoring on each candidate.</p>
+        </div>
+        <div class="step">
+          <span class="icon">⚡</span>
+          <h3>3. One-Click Buy</h3>
+          <p>Executes Market Buy with anti-MEV protection. Attaches automatic Take Profit &amp; Stop Loss levels.</p>
+        </div>
+        <div class="step">
+          <span class="icon">📡</span>
+          <h3>4. Position Monitoring</h3>
+          <p>Watches Trailing Stop Loss, KOL trades, and Smart Money Exit Signal in real time.</p>
+        </div>
+        <div class="step">
+          <span class="icon">🚨</span>
+          <h3>5. Rug Alerts</h3>
+          <p>Smart Money Exit Signal triggers auto-close when multiple smart money wallets dump simultaneously.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signals -->
+    <section id="signals" class="section dark">
+      <h2>📣 Live Skill Signals</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <span>🔥</span>
+          <h4>5-Min Trending Tokens</h4>
+          <p>Most actively traded tokens in the last 5 minutes.</p>
+          <a href="https://gmgn.ai/ai/skills/5min-trending-tokens" target="_blank">View Skill →</a>
+        </div>
+        <div class="skill-card">
+          <span>💰</span>
+          <h4>Smart Money Buy Signal</h4>
+          <p>Cluster-buy signals from high-win-rate smart money wallets.</p>
+          <a href="https://gmgn.ai/ai/skills/smart-money-buy-signal" target="_blank">View Skill →</a>
+        </div>
+        <div class="skill-card">
+          <span>👑</span>
+          <h4>KOL-Bought New Tokens</h4>
+          <p>Fresh tokens that KOL wallets have already bought into.</p>
+          <a href="https://gmgn.ai/ai/skills/kol-bought-new-tokens" target="_blank">View Skill →</a>
+        </div>
+        <div class="skill-card">
+          <span>💹</span>
+          <h4>Price Surge Signal</h4>
+          <p>Tokens with a sudden sharp spike — early pump detection.</p>
+          <a href="https://gmgn.ai/ai/skills/price-surge-signal" target="_blank">View Skill →</a>
+        </div>
+        <div class="skill-card">
+          <span>🚨</span>
+          <h4>Smart Money Exit Signal</h4>
+          <p>Detect large-scale exits before the dump hits retail.</p>
+          <a href="https://gmgn.ai/ai/skills/smart-money-exit-signal" target="_blank">View Skill →</a>
+        </div>
+        <div class="skill-card">
+          <span>🛡️</span>
+          <h4>Token Security Check</h4>
+          <p>Honeypot, rug, renounced status, and tax rate audit.</p>
+          <a href="https://gmgn.ai/ai/skills/token-security-check" target="_blank">View Skill →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Setup -->
+    <section id="setup" class="section">
+      <h2>⚙️ Quick Setup for Your AI Agent</h2>
+      <ol class="setup-steps">
+        <li>
+          <strong>Get a GMGN API Key</strong> — Go to
+          <a href="https://gmgn.ai/ai?chain=sol&tab=skills_market" target="_blank">gmgn.ai/ai</a>
+          and click <em>"Create API Key"</em>.
+        </li>
+        <li>
+          <strong>Install GMGN Skills</strong> — Paste this command into your AI Agent (Claude, GPT, etc.):
+          <pre><code>npx skills add GMGNAI/gmgn-skills</code></pre>
+        </li>
+        <li>
+          <strong>Paste the Skill Directory Prompt</strong> — Copy from the GMGN Skills Market page so your agent knows every available skill.
+        </li>
+        <li>
+          <strong>Configure <code>.env</code></strong> — Set your <code>GMGN_API_KEY</code> and <code>WALLET_ADDRESS</code>.
+        </li>
+        <li>
+          <strong>Deploy to HostGator</strong> — Upload all files to <code>public_html</code> via cPanel or FTP. The included <code>.htaccess</code> handles HTTPS redirect and SPA routing automatically.
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 AICoinUp · Powered by <a href="https://gmgn.ai" target="_blank">GMGN.AI</a> · <a href="https://github.com/wardere83/aicoinup" target="_blank">GitHub</a></p>
+    <p style="font-size:0.75rem;color:#888;">⚠️ Trading meme coins is high risk. This tool does not constitute financial advice.</p>
+  </footer>
+
+  <script src="assets/js/trader.js"></script>
+</body>
+</html>
