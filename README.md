@@ -1,0 +1,2 @@
+# aicoinup
+AI Cryptocoin Trader
